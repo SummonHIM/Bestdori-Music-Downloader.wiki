@@ -8,11 +8,11 @@
 
 ![Step2](https://user-images.githubusercontent.com/33192611/179349573-0533bc6a-8664-437e-95a0-3860933b1416.png)
 
-3. 点击`应用`→`本地储存空间`→`https://bestdori.com`→`player/lists`。右键你刚刚新建的播放列表名称，点击`复制值`
+3. 点击`应用`→`本地储存空间`→`https://bestdori.com`→`player/lists`。右键你刚刚新建的播放列表名称，点击`复制值`。
 
 ![Step3](https://user-images.githubusercontent.com/33192611/179349709-5481f50e-4c89-4706-ae74-77b0fd4067ba.png)
 
-4. 在脚本所在的文件夹新建一个文本文档，名称随意
+4. 在脚本所在的文件夹新建一个文本文档，名称随意。
 
 ![Step4](https://user-images.githubusercontent.com/33192611/179349786-29cd1187-f9e7-4c44-84d5-6abe5a7a5554.png)
 
@@ -24,11 +24,11 @@
 
 ![Step6](https://user-images.githubusercontent.com/33192611/179349815-5116b8b0-cee3-440f-8e17-ec48703420a9.png)
 
-7. 输入刚刚新建文本文档的文件名
+7. 输入刚刚新建文本文档的文件名。
 
 ![Step7](https://user-images.githubusercontent.com/33192611/179349831-096d1446-9abf-4c72-bf02-87b53adc96f7.png)
 
-8. 按下回车即可开始下载
+8. 按下回车即可开始下载。
 
 ![step8](https://user-images.githubusercontent.com/33192611/179349902-fca5d4fd-04f6-43c7-9abd-66fa5cfe1e4b.png)
 
