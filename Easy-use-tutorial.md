@@ -28,7 +28,7 @@ Right-click the script and click `Run with PowerShell`.
 
 > If PowerShell say `Cannot be loaded because running scripts is disabled on this system`. You might need to exec this command in PowerShell: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` to unlock PowerShell scripts usage restrictions.
 
-> If you're using Windows 7, you might need to upgrade your PowerShell version to 5.1. Click [here](https://docs.microsoft.com/powershell/scripting/windows-powershell/wmf/setup/install-configure?view=powershell-5.1) to learn how to upgrade your powershell to 5.1.
+> If you're using Windows 7 or 8, you might need to upgrade your PowerShell version to 5.1. Click [here](https://docs.microsoft.com/powershell/scripting/windows-powershell/wmf/setup/install-configure?view=powershell-5.1) to learn how to upgrade your powershell to 5.1.
 
 ![Step6](https://user-images.githubusercontent.com/33192611/179349815-5116b8b0-cee3-440f-8e17-ec48703420a9.png)
 
