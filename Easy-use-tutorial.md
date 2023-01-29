@@ -35,10 +35,10 @@ Right-click the script and click `Run with PowerShell`.
 # Step 7
 Enter the filename of the text document.
 
-![Step7](https://user-images.githubusercontent.com/33192611/179349831-096d1446-9abf-4c72-bf02-87b53adc96f7.png)
+![Step7](https://user-images.githubusercontent.com/33192611/215315590-5ec42dba-a96d-414a-b079-5d52fbe9015e.png)
 
 # Step 8
 Press enter, then ok!
 
-![step8](https://user-images.githubusercontent.com/33192611/179349902-fca5d4fd-04f6-43c7-9abd-66fa5cfe1e4b.png)
+![Step8](https://user-images.githubusercontent.com/33192611/215315606-5a833a29-399b-4957-83ba-84fcb7a90283.png)
 
